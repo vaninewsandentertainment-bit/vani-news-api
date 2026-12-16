@@ -1,0 +1,17 @@
+name = "vani-news-api"
+main = "worker/index.ts"
+compatibility_date = "2025-01-15"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vani-news-db"
+database_id = "187d0150-1bbd-4667-9509-f1b4ee59ed46"
+migrations_dir = "worker/migrations"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "vani-news-media"
+
+[vars]
+SITE_ORIGIN = "https://vaninews.pages.dev"
